@@ -80,10 +80,10 @@ Também tenho interesse especial por arquitetura de software, qualidade de códi
 
 <!-- experience:start -->
 <p align="center">
-  <img src="assets/experience.svg" width="100%" alt="Escada animada da carreira na UNIFOR: Estagiário, depois Desenvolvedor Web Júnior, depois Desenvolvedor Web Pleno, com 8 anos e 5 meses de experiência.">
+  <img src="assets/experience.svg" width="100%" alt="Escada animada da carreira na UNIFOR: Estagiário, depois Desenvolvedor Web Júnior, depois Desenvolvedor Web Pleno, com 8 anos e 6 meses de experiência.">
 </p>
 
-<p align="center"><strong>8 anos e 5 meses de experiência</strong>, do estágio ao cargo atual.</p>
+<p align="center"><strong>8 anos e 6 meses de experiência</strong>, do estágio ao cargo atual.</p>
 <!-- experience:end -->
 
 ### Universidade de Fortaleza (UNIFOR) · Diretoria de Tecnologia
